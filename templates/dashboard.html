@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SafeLink Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body class="bg-light">
+
+
+<div class="container mt-5">
+
+
+    <div class="card shadow">
+
+
+        <div class="card-header bg-primary text-white text-center">
+
+            <h2>
+                SafeLink Dashboard
+            </h2>
+
+        </div>
+
+
+        <div class="card-body">
+
+
+            <h4>
+                Welcome, {{ name }}
+            </h4>
+
+
+            <hr>
+
+
+            <!-- Statistics Cards -->
+
+            <div class="row text-center">
+
+
+                <!-- Total Scans -->
+
+                <div class="col-md-3 mb-3">
+
+                    <div class="card border-primary">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Total Scans
+                            </h5>
+
+                            <h2>
+                                {{ total_scans }}
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Safe Websites -->
+
+                <div class="col-md-3 mb-3">
+
+                    <div class="card border-success">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Safe Websites
+                            </h5>
+
+                            <h2>
+                                {{ safe_websites }}
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Medium Risk -->
+
+                <div class="col-md-3 mb-3">
+
+                    <div class="card border-warning">
+
+                        <div class="card-body">
+
+                            <h5>
+                                Medium Risk
+                            </h5>
+
+                            <h2>
+                                {{ medium_risk }}
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- High Risk -->
+
+                <div class="col-md-3 mb-3">
+
+                    <div class="card border-danger">
+
+                        <div class="card-body">
+
+                            <h5>
+                                High Risk
+                            </h5>
+
+                            <h2>
+                                {{ high_risk }}
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Risk Analytics Chart -->
+
+            <div class="card mt-4 shadow-sm">
+
+
+                <div class="card-header bg-dark text-white text-center">
+
+                    <h4>
+                        Website Risk Analytics
+                    </h4>
+
+                </div>
+
+
+                <div class="card-body">
+
+                    <canvas id="riskChart"></canvas>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="d-grid gap-2 mt-4">
+
+
+                <a href="/scanner"
+                   class="btn btn-success">
+
+                    Scan Website
+
+                </a>
+
+
+                <a href="/history"
+                   class="btn btn-info">
+
+                    View Scan History
+
+                </a>
+
+                <a href="/profile"
+                     class="btn btn-primary">
+
+                 👤 My Profile
+
+                </a>
+
+                <a href="/logout"
+                   class="btn btn-danger">
+
+                    Logout
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js">
+</script>
+
+
+<script>
+
+
+    const ctx = document.getElementById('riskChart');
+
+
+    new Chart(ctx, {
+
+
+        type: 'pie',
+
+
+        data: {
+
+
+            labels: [
+
+                'Safe Websites',
+
+                'Medium Risk',
+
+                'High Risk'
+
+            ],
+
+
+            datasets: [{
+
+                label: 'Website Risk Distribution',
+
+
+                data: [
+
+                    {{ safe_websites }},
+
+                    {{ medium_risk }},
+
+                    {{ high_risk }}
+
+                ],
+
+
+                borderWidth: 1
+
+            }]
+
+
+        },
+
+
+        options: {
+
+
+            responsive: true,
+
+
+            plugins: {
+
+
+                legend: {
+
+
+                    position: 'bottom'
+
+
+                }
+
+
+            }
+
+
+        }
+
+
+    });
+
+
+</script>
+
+
+</body>
+
+</html>
