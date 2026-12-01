@@ -1,0 +1,64 @@
+SafeLink – 6 Weeks Daily Development Diary
+Project Title: SafeLink – Intelligent Website Security Analysis & Threat Detection System
+Duration: 6 Weeks
+Technology Used: Python, Flask, HTML, CSS, Bootstrap, SQLite, GitHub, Render
+
+Week 1 – Project Planning and Setup
+Day 1: Selected the project idea SafeLink, a website security analysis and threat detection system.
+Day 2: Studied the basic concept of website security and common online threats.
+Day 3: Identified the main objectives and features of the SafeLink project.
+Day 4: Planned the project modules, including registration, login, URL scanning, dashboard and scan history.
+Day 5: Installed and configured Visual Studio Code and Python for project development.
+Day 6: Created the main project folder and arranged the required files and folders.
+Day 7: Started learning Flask and understood its basic structure and working.
+
+Week 2 – Frontend Development
+Day 8: Created the basic homepage of the SafeLink website using HTML.
+Day 9: Designed the navigation bar and added links to different website pages.
+Day 10: Used Bootstrap to improve the layout and responsiveness of the website.
+Day 11: Created the About page to explain the purpose and features of SafeLink.
+Day 12: Created the Contact page for displaying contact information.
+Day 13: Designed the Login page for existing users.
+Day 14: Designed the Registration page for new users.
+
+Week 3 – Backend and Database Development
+Day 15: Started backend development using Python Flask.
+Day 16: Created Flask routes to connect different website pages.
+Day 17: Connected the Flask application with an SQLite database.
+Day 18: Created the users table to store user registration details.
+Day 19: Created the scan history table to store website scanning results.
+Day 20: Implemented user registration functionality.
+Day 21: Implemented login functionality and password hashing for better password security.
+
+Week 4 – Website Security Scanner
+Day 22: Started developing the URL scanning module.
+Day 23: Implemented URL validation to check the entered website address.
+Day 24: Added HTTPS checking to identify websites without secure connections.
+Day 25: Added checks for IP addresses, long URLs and suspicious symbols.
+Day 26: Added detection of suspicious keywords such as login, verify, bank, free and update.
+Day 27: Implemented a risk scoring system based on identified suspicious features.
+Day 28: Added Safe, Medium Risk and High Risk categories according to the calculated score.
+
+Week 5 – Dashboard and Testing
+Day 29: Developed the user dashboard to display website scanning information.
+Day 30: Added total website scans and risk category statistics to the dashboard.
+Day 31: Connected the scanning module with the database to save scan results.
+Day 32: Developed the scan history page to display previous scanning records.
+Day 33: Created the user profile page to display user information and scan statistics.
+Day 34: Implemented logout functionality and tested user navigation.
+Day 35: Tested registration, login, URL scanning and scan history features and worked on fixing errors.
+
+Week 6 – GitHub, Deployment and Final Improvements
+Day 36: Reviewed the complete project structure and checked the required files.
+Day 37: Created and updated the GitHub repository for the SafeLink project.
+Day 38: Added a .gitignore file to exclude unnecessary files such as the local database and Python cache files.
+Day 39: Uploaded the latest project code to GitHub using Git commands.
+Day 40: Connected the GitHub repository with Render for online deployment.
+Day 41: Deployed the Flask application on Render and worked on resolving deployment and database errors.
+Day 42: Tested the live website, checked registration and login functionality, and worked on final improvements.
+
+Final Project Outcome:
+Successfully developed and deployed the SafeLink website security analysis system using Python Flask, HTML, CSS, Bootstrap and SQLite.
+The system provides user registration, login, URL security analysis, risk scoring, dashboard statistics and scan history features.
+Project Repository: https://github.com/Kaur4567/SafeLink-Intelligent-Website-Security-Analysis
+Live Website: https://safelink-intelligent-website-security-gzyj.onrender.com
